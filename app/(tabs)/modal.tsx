@@ -130,7 +130,7 @@ export default function ProfileScreen() {
               </View>
               <View style={styles.infoContent}>
                 <Text style={styles.infoLabel}>Member Sejak</Text>
-                <Text style={styles.infoValue}>2025</Text>
+                <Text style={styles.infoValue}>2026</Text>
               </View>
             </View>
           </View>
